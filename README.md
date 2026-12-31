@@ -14,6 +14,16 @@ npm install
 npm install -g @bytecodealliance/jco
 ```
 
+## Quick Run
+
+To build and run the Node.js example in one step:
+
+```bash
+./run.bash
+```
+
+This runs `build.bash` and invokes the transpiled module with Node.js.
+
 ## Building the Component
 
 Run the build script:
